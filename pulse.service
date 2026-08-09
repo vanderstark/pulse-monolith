@@ -1,0 +1,13 @@
+[Unit]
+Description=Pulse Monitoring
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/pulse
+Restart=always
+RestartSec=10
+Environment=PULSE_DATA_DIR=/etc/pulse
+
+[Install]
+WantedBy=multi-user.target

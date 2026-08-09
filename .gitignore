@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Log
+*.log
+
+# Binary hasil download
+*.tar.gz
